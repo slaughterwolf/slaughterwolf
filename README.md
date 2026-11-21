@@ -1,8 +1,5 @@
 <p align="center"><img width="300" src="https://media.discordapp.net/attachments/1568792894108598272/1572529385959858337/IMG_9247.png?ex=6b0350dd&is=6b01ff5d&hm=fb3d4b75a62e6af4b7466100fd0733c01a8fedf6d5836f5950c590626efefcd7&format=webp&quality=lossless&width=798&height=1024" />
 </p>
-<p align="center"><img width="300" src="https://media.discordapp.net/attachments/582066542083178508/1573830844789952642/image.png?ex=6b036fb1&is=6b021e31&hm=abd1f3ac36dc8229a52a2420671d1e8985d82bfad13fb20af38eb7e88cb3ed96&format=webp&quality=lossless" />
-</p>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">@aj ???
   
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [interests](https://spacehey.com/wolfcorpse) [kuro](https://kuro.rip/pervert)
 
