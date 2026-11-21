@@ -1,7 +1,8 @@
 <p align="center"><img width="300" src="https://media.discordapp.net/attachments/1568792894108598272/1572529385959858337/IMG_9247.png?ex=6b0350dd&is=6b01ff5d&hm=fb3d4b75a62e6af4b7466100fd0733c01a8fedf6d5836f5950c590626efefcd7&format=webp&quality=lossless&width=798&height=1024" />
 </p>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">drawing by my good pal @BlessTheDeadBoy on x ;)
-  
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">drawing by my good [pal](https://x.com/BlessTheDeadBoy) ;)
+
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [interests](https://spacehey.com/wolfcorpse) [kuro](https://kuro.rip/pervert)
 
 
