@@ -1,4 +1,4 @@
-<p align="center"><img width="300" src="https://media.discordapp.net/attachments/1568792894108598272/1572529385959858337/IMG_9247.png?ex=6b0350dd&is=6b01ff5d&hm=fb3d4b75a62e6af4b7466100fd0733c01a8fedf6d5836f5950c590626efefcd7&format=webp&quality=lossless&width=798&height=1024" />
+<p align="center"><img width="300" src="https://64.media.tumblr.com/802453c4d3afc75163c161cc2e7ed9a7/9c4265bf3d813934-37/s1280x1920/53dd2d12320442080af58212e06b32a79b87e042.pnj" />
 </p>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">drawing by my good [pal](https://x.com/BlessTheDeadBoy) ;)
