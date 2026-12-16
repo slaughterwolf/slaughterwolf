@@ -6,7 +6,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">![](https://komarev.com/ghpvc/?username=slaughterwolf&label=hi&color=e8e9eb)
 
-<p align="center"><img width="80" src="https://freepngimg.com/thumb/c/50493-letter-c.png" />
+<p align="center"><img width="60" src="https://freepngimg.com/thumb/c/50493-letter-c.png" />
 </p>
 
 
