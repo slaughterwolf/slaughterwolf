@@ -1,5 +1,6 @@
 <p align="center"><img width="550" src="https://pbs.twimg.com/media/HZKZqwoakAAqZTL?format=jpg&name=large" />
 </p>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">20yr old man: yeah I fw the slendytubbies. Lol
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [interests](https://spacehey.com/wolfcorpse) [kuro](https://kuro.rip/pervert)
 
