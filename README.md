@@ -1,4 +1,4 @@
-<p align="center"><img width="550" src="https://64.media.tumblr.com/802453c4d3afc75163c161cc2e7ed9a7/9c4265bf3d813934-37/s1280x1920/53dd2d12320442080af58212e06b32a79b87e042.pnj" />
+<p align="center"><img width="550" src="https://64.media.tumblr.com/d39b18043f3c948834e77087407f86d6/3de6661729495b26-d2/s400x600/d83768c1d102fcb829a63ecd1ed6b399b606c9f8.gif" />
 </p>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [interests](https://spacehey.com/wolfcorpse) [kuro](https://kuro.rip/pervert)
