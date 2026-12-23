@@ -1,6 +1,6 @@
 <p align="center"><img width="500" src="https://64.media.tumblr.com/41731b0d9ba9b9b3fdf55a9e931fbdeb/eed6b9148582554b-3b/s400x600/e9791398a47a9ec37f9e7bca9d7267b907df7382.gif" />
 </p>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>hill.exe8</sub>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>hill.exe8</sub>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [interests](https://spacehey.com/wolfcorpse) [kuro](https://kuro.rip/pervert)
 
