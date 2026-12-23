@@ -7,7 +7,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">![](https://komarev.com/ghpvc/?username=slaughterwolf&label=hi&color=e8e9eb)
 
-<p align="center"><img width="100" src="https://64.media.tumblr.com/4789935219f52d747e89a787e6fbee49/de12a9c7140b6323-9d/s640x960/143684c181864fb64a1343dc782199652060b0cb.pnj" />
+<p align="center"><img width="95" src="https://64.media.tumblr.com/4789935219f52d747e89a787e6fbee49/de12a9c7140b6323-9d/s640x960/143684c181864fb64a1343dc782199652060b0cb.pnj" />
 </p>
 
 
