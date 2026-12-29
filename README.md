@@ -1,4 +1,4 @@
-<p align="center"><img width="400" src="https://64.media.tumblr.com/7d1397b6369fa6c89e3b2b3885245d97/e77958f5293f3b7a-27/s2048x3072/0d7ca11780eda1f8c377f114370abb01472c1b67.pnj" />
+<p align="center"><img width="600" src="https://64.media.tumblr.com/7d1397b6369fa6c89e3b2b3885245d97/e77958f5293f3b7a-27/s2048x3072/0d7ca11780eda1f8c377f114370abb01472c1b67.pnj" />
 </p>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center"> <sub>twt : TwSnili</sub>
