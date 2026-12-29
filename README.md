@@ -1,6 +1,6 @@
-<p align="center"><img width="400" src="https://64.media.tumblr.com/1acd61041fc5ca3230f773f0d96ea1be/fc791ccdeaf8f1ca-e5/s1280x1920/da322a6cab3d8d5a61c53bf81ac3942d1f0d5e1c.gif" />
+<p align="center"><img width="400" src="https://64.media.tumblr.com/7d1397b6369fa6c89e3b2b3885245d97/e77958f5293f3b7a-27/s2048x3072/0d7ca11780eda1f8c377f114370abb01472c1b67.pnj" />
 </p>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>hill.exe8</sub>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>twt : TwSnili</sub>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [interests](https://spacehey.com/wolfcorpse) [kuro](https://kuro.rip/pervert)
 
