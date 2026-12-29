@@ -1,4 +1,4 @@
-<p align="center"><img width="500" src="https://64.media.tumblr.com/7db7ab9db5550c25e53c678efb3c8f2e/af9324b793c92454-90/s1280x1920/94666cf00e226d552fd614f18d70cc10e63d50eb.gif" />
+<p align="center"><img width="400" src="https://64.media.tumblr.com/7db7ab9db5550c25e53c678efb3c8f2e/af9324b793c92454-90/s1280x1920/94666cf00e226d552fd614f18d70cc10e63d50eb.gif" />
 </p>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>hill.exe8</sub>
 
