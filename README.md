@@ -1,6 +1,6 @@
-<p align="center"><img width="500" src="https://64.media.tumblr.com/d2d2904a2fa909c7b1286ae41c0e2018/8cb1bd253043bfa5-b7/s400x600/249ca07bb04877a059cfd881cf9d5ca05611bb60.gifv" />
+<p align="center"><img width="300" src="https://64.media.tumblr.com/d2d2904a2fa909c7b1286ae41c0e2018/8cb1bd253043bfa5-b7/s400x600/249ca07bb04877a059cfd881cf9d5ca05611bb60.gifv" />
 </p>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center"> <sub>x/@TwSnili</sub>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>@lonewty</sub>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [interests](https://spacehey.com/wolfcorpse) [kuro](https://kuro.rip/pervert)
 
