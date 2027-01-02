@@ -1,4 +1,4 @@
-<p align="center"><img width="400" src="https://64.media.tumblr.com/d2d2904a2fa909c7b1286ae41c0e2018/8cb1bd253043bfa5-b7/s400x600/249ca07bb04877a059cfd881cf9d5ca05611bb60.gifv" />
+<p align="center"><img width="400" src="https://64.media.tumblr.com/41731b0d9ba9b9b3fdf55a9e931fbdeb/eed6b9148582554b-3b/s400x600/e9791398a47a9ec37f9e7bca9d7267b907df7382.gifv" />
 </p>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>@lonewty</sub>
 
