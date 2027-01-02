@@ -13,7 +13,7 @@
 <p align="center"><img width="400" src="https://github.com/user-attachments/assets/7eef2aff-bcb9-47b0-b73f-d32a9b27f9fa" />
 </p>
 
-<p align="center">@vinny ur acc disgusting
+<p align="center">@vin ur acc disgusting
 
 <!--
 **slaughterwolf/slaughterwolf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
